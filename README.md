@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá eu sou a Isabela 👋
 
-<!--
-**isabela-maya17/isabela-maya17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Olá, eu sou [Isabela]
+🚀 Apaixonado(a)música
+🌱 Atualmente aprendendo [Visual Studio Code MySQL]
 
-Here are some ideas to get you started:
+#### SUAS FERRAMENTAS E PODERES (TECNOLOGIAS)
+Visual Studio Code
+MySQL 
+#### O QUE VOCÊ ANDA FAZENDO?
+💻 Trabalhando em um projeto de [Wandinha]
+🎯 Meus objetivos para este ano são aprender mais tecnologia.q  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### CONECTE-SE COMIGO:
+Adicione links para seu LinkedIn, Instagram, ou qualquer outra rede que você queira
+compartilhar.
